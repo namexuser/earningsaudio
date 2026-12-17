@@ -1,21 +1,44 @@
-MIT License
+Copyright (c) [YEAR] [YOUR NAME / ORGANIZATION]
+All Rights Reserved.
 
-Copyright (c) 2026 namexuser
+1. License Grant (Viewing Rights Only)
+Permission is hereby granted to view and read the source code and associated
+documentation files (the "Software") publicly hosted in this repository for
+personal, non-commercial, educational, or evaluation purposes only.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. Restrictions
+Unless you have obtained express prior written permission from the copyright
+holder, you are strictly prohibited from doing any of the following:
+  (a) Commercial Use: You may not use the Software, in whole or in part, for
+      any commercial purpose, including selling, licensing, sublicensing, or
+      integrating it into a commercial product or service.
+  (b) Modification: You may not modify, adapt, translate, reverse engineer,
+      decompile, disassemble, or create derivative works based on the Software.
+  (c) Distribution: You may not redistribute, republish, transmit, sublicense,
+      or otherwise share copies of the Software, whether in source code or
+      compiled/binary form, publicly or privately.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. License and Copyright Notice
+Any permitted copy or reference to the Software must include the above copyright
+notice and this permission notice in full.
 
+4. Disclaimer of Warranty
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE COPYRIGHT
+HOLDER MAKES NO REPRESENTATIONS OR WARRANTIES REGARDING THE ACCURACY,
+RELIABILITY, OR COMPLETENESS OF THE SOFTWARE.
+
+5. Limitation of Liability
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF, OR
+INABILITY TO USE, THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+6. Reservation of Rights
+All rights not expressly granted to you in this License are reserved by the
+copyright holder.
