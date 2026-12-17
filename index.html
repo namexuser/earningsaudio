@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>earningsaudio — Lights on the Filing (Interim Preview)</title>
+  <meta name="description" content="Ungated interim audio feed from earningsaudio (Royal Consultancy LLC). Strictly factual, non-advisory summaries of corporate filings and institutional research." />
+
+  <!-- Typography: Newsreader, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Interim Status Banner -->
+  <div class="interim-banner" role="region" aria-label="Interim platform notice">
+    <div class="container interim-banner__inner">
+      <span class="status-pill">INTERIM OPEN-ACCESS PREVIEW</span>
+      <p class="interim-banner__text">
+        All episodes are currently <strong>ungated</strong> with no paywall, login, or checkout while the full subscription platform is being completed.
+      </p>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <div class="brand">
+        <a href="#top" class="brand__wordmark">earningsaudio</a>
+        <span class="brand__signature">Lights on the Filing</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#catalog" class="nav-link">Episodes</a>
+        <a href="#disclosures" class="nav-link">Disclosures &amp; FAQ</a>
+        <button type="button" id="openAnalyticsBtn" class="btn btn--outline btn--sm" aria-haspopup="dialog">
+          Playback Analytics <span id="analyticsSessionBadge" class="mono-badge">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero / Editorial Posture -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__main">
+          <p class="eyebrow mono">ROYAL CONSULTANCY LLC · DBA EARNINGSAUDIO</p>
+          <h1 class="hero__title">Factual audio briefings from primary filings and institutional research.</h1>
+          <p class="hero__lead">
+            <strong>earningsaudio</strong> reports what source filings, disclosures, and institutional records state—without investment, legal, or tax advice, price targets, or directional recommendations.
+          </p>
+        </div>
+        <aside class="hero__disclosure-box" aria-label="Opening disclosure">
+          <div class="disclosure-box__header mono">STANDARD OPENING DISCLOSURE</div>
+          <p>
+            All audio and text on this site are provided strictly for <strong>educational and informational purposes</strong>. Nothing published by Royal Consultancy LLC constitutes an offer, solicitation, or recommendation to buy, sell, or hold any security or financial instrument.
+          </p>
+          <div class="disclosure-box__meta mono">
+            <span>ACCESS: UNGATED</span>
+            <span>STATUS: INTERIM PREVIEW</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Controls: Search & Category Filters -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="controls-bar">
+          <div class="search-wrap">
+            <label for="searchInput" class="sr-only">Search episodes by title, topic, source, or filename</label>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search title, topic, source, or filename..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-btn is-active" data-category="All">All</button>
+            <button type="button" class="filter-btn" data-category="Macro & Rates">Macro &amp; Rates</button>
+            <button type="button" class="filter-btn" data-category="AI & Capex">AI &amp; Capex</button>
+            <button type="button" class="filter-btn" data-category="Market Structure & Strategy">Market Structure &amp; Strategy</button>
+          </div>
+        </div>
+
+        <div class="catalog-meta mono">
+          <span id="episodeCount">Loading episodes...</span>
+        </div>
+
+        <!-- Episode Grid -->
+        <div id="episodeList" class="episode-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Disclosures & FAQ -->
+    <section id="disclosures" class="disclosures-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow mono">GOVERNANCE &amp; METHODOLOGY</p>
+          <h2 class="section-title">Disclosures, Conflicts &amp; FAQ</h2>
+        </div>
+
+        <div class="disclosures-grid">
+          <article class="info-card">
+            <h3>1. Non-Advisory &amp; Factual Scope</h3>
+            <p>
+              <strong>Royal Consultancy LLC</strong> (doing business as <strong>earningsaudio</strong>) is an independent financial publisher. We are not a registered investment adviser, broker-dealer, law firm, or accounting firm.
+            </p>
+            <p>
+              Episodes summarize publicly available filings, transcripts, and institutional research records. We do not issue buy/sell/hold ratings, price targets, or return projections. Listeners are solely responsible for verifying primary source documents before making financial decisions.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>2. Vendor &amp; Platform Conflicts Note</h3>
+            <p>
+              Royal Consultancy LLC receives no compensation from issuers, asset managers, or research institutions referenced in these episodes.
+            </p>
+            <p>
+              Third-party institutional names (e.g., UBS, Vanguard, Charles Schwab, Goldman Sachs) are cited strictly for source attribution. Citation does not imply endorsement, affiliation, or sponsorship.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>3. Interim Site vs. Full Subscription Platform</h3>
+            <p>
+              This site is a temporary, ungated preview feed operating while the full subscription platform is being finalized.
+            </p>
+            <p>
+              No accounts, payment methods, or personal registration details are collected here. When the full platform launches, subscriber access and archival tools will migrate to the primary application.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>4. Playback Analytics &amp; Privacy Notice</h3>
+            <p>
+              To evaluate audio reliability and listener completion patterns, this site records <strong>local, session-level playback telemetry</strong> (session ID, episode ID, active listened seconds, playback speed, seek events, and milestone checkpoints) in your browser's <code>localStorage</code>.
+            </p>
+            <p>
+              <strong>By playing audio on this site, you accept this local playback telemetry.</strong> No third-party advertising trackers or cross-site cookies are loaded. Optional webhook forwarding is disabled by default unless explicitly configured in the Playback Analytics drawer.
+            </p>
+          </article>
+        </div>
+
+        <footer class="site-footer">
+          <div class="site-footer__left">
+            <p class="mono"><strong>ROYAL CONSULTANCY LLC</strong> · DBA EARNINGSAUDIO · "LIGHTS ON THE FILING"</p>
+            <p>Educational and informational use only. Not investment, legal, or tax advice.</p>
+          </div>
+          <div class="site-footer__right mono">
+            <span>Inquiries &amp; Corrections:</span>
+            <a href="mailto:ask@earningsaudio.com">ask@earningsaudio.com</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom HTML5 Audio Player -->
+  <aside id="audioPlayerBar" class="player-bar is-idle" aria-label="Audio player">
+    <div class="container player-bar__inner">
+      <div class="player-meta">
+        <div class="player-meta__top mono">
+          <span id="playerSourceLabel">NO EPISODE SELECTED</span>
+          <span id="playerStatusPill" class="player-status">IDLE</span>
+        </div>
+        <div id="playerTitle" class="player-meta__title">Select an episode to begin playback</div>
+        <div id="playerError" class="player-error" role="alert" hidden></div>
+      </div>
+
+      <div class="player-controls">
+        <div class="player-buttons">
+          <button type="button" id="skipBackBtn" class="icon-btn mono" title="Skip back 15 seconds" aria-label="Skip back 15 seconds" disabled>-15s</button>
+          <button type="button" id="playPauseBtn" class="play-btn" aria-label="Play or pause" disabled>Play</button>
+          <button type="button" id="skipFwdBtn" class="icon-btn mono" title="Skip forward 15 seconds" aria-label="Skip forward 15 seconds" disabled>+15s</button>
+        </div>
+
+        <div class="scrubber-wrap">
+          <span id="currentTimeEl" class="time-display mono">00:00</span>
+          <input type="range" id="scrubber" class="scrubber" min="0" max="100" value="0" step="0.1" aria-label="Playback position" disabled />
+          <span id="durationEl" class="time-display mono">00:00</span>
+        </div>
+      </div>
+
+      <div class="player-utilities">
+        <label for="rateSelect" class="sr-only">Playback speed</label>
+        <select id="rateSelect" class="rate-select mono" aria-label="Playback speed" disabled>
+          <option value="1">1.0x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2.0x</option>
+        </select>
+
+        <button type="button" id="muteBtn" class="icon-btn mono" aria-label="Toggle mute" disabled>Vol</button>
+        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.05" value="1" aria-label="Volume" disabled />
+      </div>
+    </div>
+    <audio id="html5Audio" preload="metadata"></audio>
+  </aside>
+
+  <!-- Playback Analytics Drawer / Modal -->
+  <div id="analyticsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="analyticsModalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow mono">CLIENT-SIDE TELEMETRY ENGINE</p>
+          <h2 id="analyticsModalTitle">Playback Analytics &amp; Session Log</h2>
+        </div>
+        <button type="button" id="closeAnalyticsBtn" class="btn btn--outline btn--sm" aria-label="Close analytics drawer">Close</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Summary KPIs -->
+        <div id="analyticsKpis" class="kpi-grid"></div>
+
+        <!-- Per-Episode Table -->
+        <div class="analytics-block">
+          <div class="analytics-block__header">
+            <h3>Per-Episode Performance</h3>
+            <div class="analytics-actions">
+              <button type="button" id="exportJsonBtn" class="btn btn--outline btn--sm">Export JSON</button>
+              <button type="button" id="exportCsvBtn" class="btn btn--outline btn--sm">Export CSV</button>
+              <button type="button" id="clearAnalyticsBtn" class="btn btn--danger btn--sm">Clear Local Data</button>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Episode</th>
+                  <th>Plays</th>
+                  <th>Sessions</th>
+                  <th>Listened</th>
+                  <th>Avg Comp %</th>
+                  <th>Completed (&ge;90%)</th>
+                  <th>Speed Dist.</th>
+                  <th>Avg Drop-off</th>
+                </tr>
+              </thead>
+              <tbody id="analyticsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Webhook Collector Configuration -->
+        <div class="analytics-block webhook-box">
+          <h3>Optional External Collector Webhook (POST JSON)</h3>
+          <p class="muted-text">
+            Configure an HTTPS endpoint to forward session heartbeats and lifecycle snapshots (<code>play</code>, <code>pause</code>, <code>seeked</code>, <code>ratechange</code>, <code>ended</code>, <code>heartbeat</code>, <code>exit</code>). Leave blank to keep telemetry strictly local.
+          </p>
+          <div class="webhook-form">
+            <input type="url" id="webhookUrlInput" class="search-input mono" placeholder="https://collector.example.com/v1/playback-events" />
+            <button type="button" id="saveWebhookBtn" class="btn btn--primary btn--sm">Save Endpoint</button>
+          </div>
+          <p id="webhookStatus" class="mono muted-text"></p>
+        </div>
+
+        <!-- Recent Event Log -->
+        <div class="analytics-block">
+          <h3>Recent Behavioral Events (Last 20)</h3>
+          <div id="recentEventsLog" class="event-log mono"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
