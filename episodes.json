@@ -1,4 +1,94 @@
 [
+    {
+    "id": "ep-14-turning-masterpieces-into-bank-vaults",
+    "reference_id": "EA-2026-1220-14",
+    "title": "Art-Backed Lending Mechanics, Custody Standards, and Collateral Valuation",
+    "category": "Market Structure & Strategy",
+    "source": "Art Finance & Private Wealth Research",
+    "source_type": "Alternative Asset Structure Review",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "Turning_Masterpieces_Into_Bank_Vaults.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36620110/Turning_Masterpieces_Into_Bank_Vaults.mp3",
+    "summary": "Review of how private banks and specialty lenders underwrite fine art as loan collateral, detailing loan-to-value (LTV) haircuts, freeport custody rules, and title verification.",
+    "highlights": [
+      "Outlines standard LTV ratios (typically 40%–50% of conservative auction low estimates) and borrower recourse terms.",
+      "Details UCC-1 lien filings, provenance verification, and third-party fine art appraisal requirements.",
+      "Examines specialized climate-controlled storage and museum-loan covenants used to protect collateral value."
+    ]
+  },
+  {
+    "id": "ep-15-how-gen-z-rewrites-the-art-market",
+    "reference_id": "EA-2026-1220-15",
+    "title": "Generational Wealth Transfer and Shifting Buyer Demographics in the Art Market",
+    "category": "Market Structure & Strategy",
+    "source": "Global Art Market & Wealth Survey Data",
+    "source_type": "Market Structure Brief",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "How_Gen_Z_Rewrites_the_Art_Market.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36620111/How_Gen_Z_Rewrites_the_Art_Market.mp3",
+    "summary": "Factual examination of buyer cohort shifts across primary galleries and auction houses as younger collectors enter higher price tiers.",
+    "highlights": [
+      "Compares expenditure growth and auction bidding share between Gen Z/millennial buyers and legacy collector cohorts.",
+      "Reviews shifting medium preferences across contemporary works, digital-native editions, and emerging artists.",
+      "Documents how online viewing rooms and transparent price data alter traditional gallery discovery."
+    ]
+  },
+  {
+    "id": "ep-16-how-wealthy-collectors-really-buy-art",
+    "reference_id": "EA-2026-1220-16",
+    "title": "Primary Gallery Allocations, Private Sales, and Auction Guarantee Mechanics",
+    "category": "Market Structure & Strategy",
+    "source": "Art Market Advisory & Auction Filings",
+    "source_type": "Transaction Structure Review",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "How_Wealthy_Collectors_Really_Buy_Art.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36620112/How_Wealthy_Collectors_Really_Buy_Art.mp3",
+    "summary": "Structural walkthrough of how high-net-worth buyers source works outside public salerooms through gallery vetting, private treaties, and third-party auction guarantees.",
+    "highlights": [
+      "Explains primary-market waitlist vetting, museum-placement commitments, and right-of-first-refusal clauses.",
+      "Breaks down third-party irrevocable bids and financing fee splits in evening auction sales.",
+      "Contrasts public auction buyer's premiums with private-sale commission structures."
+    ]
+  },
+  {
+    "id": "ep-17-how-billionaires-turn-art-into-loans",
+    "reference_id": "EA-2026-1220-17",
+    "title": "Liquidity Management and Tax Deferral Using Art-Collateralized Credit Facilities",
+    "category": "Market Structure & Strategy",
+    "source": "Private Banking & Family Office Commentary",
+    "source_type": "Capital Allocation Brief",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "How_Billionaires_Turn_Art_Into_Loans.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36620113/How_Billionaires_Turn_Art_Into_Loans.mp3",
+    "summary": "Analysis of how ultra-high-net-worth collectors unlock liquidity from appreciated collections without triggering capital gains realization or auction transaction fees.",
+    "highlights": [
+      "Compares the after-tax cost of borrowing against art collections versus selling into a 28% U.S. collectibles capital gains rate.",
+      "Reviews floating-rate SOFR spreads, margin-call triggers, and mark-to-market revaluation intervals.",
+      "Notes how proceeds are deployed into operating businesses, real estate, or additional acquisitions."
+    ]
+  },
+  {
+    "id": "ep-18-why-gen-z-collectors-hide-their-art",
+    "reference_id": "EA-2026-1220-18",
+    "title": "Off-Market Transactions, Freeport Storage, and Privacy Preferences Among Younger Collectors",
+    "category": "Market Structure & Strategy",
+    "source": "Art Market Intelligence & Gallery Reports",
+    "source_type": "Market Behavior Note",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "Why_Gen_Z_Collectors_Hide_Their_Art.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36620115/Why_Gen_Z_Collectors_Hide_Their_Art.mp3",
+    "summary": "Examination of why younger high-net-worth buyers increasingly favor private gallery placements, confidential sales, and secure storage over public auction visibility.",
+    "highlights": [
+      "Documents rising private-sale volume relative to public auction turnover at major auction houses.",
+      "Reviews operational security, provenance discretion, and price-anchoring concerns driving off-market deals.",
+      "Details the role of independent art advisors and anonymous corporate entities in discreet acquisitions."
+    ]
+  },
 {
     "id": "ep-10-wall-street-misprices-intelligence-explosion",
     "reference_id": "EA-2026-1220-10",
