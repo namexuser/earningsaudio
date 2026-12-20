@@ -1,5 +1,77 @@
 [
   {
+    "id": "ep-10-wall-street-misprices-intelligence-explosion",
+    "reference_id": "EA-2026-1220-10",
+    "title": "AI Capability Acceleration vs. Public Market Implied Timelines",
+    "category": "Market Structure & Strategy",
+    "source": "SALP Partner Letter",
+    "source_type": "Hedge Fund Investor Letter Review",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "Why_Wall_Street_Misprices_the_Intelligence_Explosion.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36605293/Why_Wall_Street_Misprices_the_Intelligence_Explosion.mp3",
+    "summary": "Examination of SALP's Q3 2026 letter comparing reported recursive AI research acceleration against equity market valuation multiples.",
+    "highlights": [
+      "Reviews the letter's thesis that recursive AI research automation accelerates effective progress rates from 1.5x–2x in late 2026 toward 3x in 2027.",
+      "Contrasts implied market expectations of 0.3 to 0.6 years of progress against the fund's modeled 1.8 to 6.2 year percentile range.",
+      "Summarizes the fund's framework linking autonomous agent workflows to white-collar enterprise software demand."
+    ]
+  },
+  {
+    "id": "ep-11-wall-street-mispricing-anthropic",
+    "reference_id": "EA-2026-1220-11",
+    "title": "Frontier AI Lab Revenue Trajectory and Valuation Multiples: Anthropic Case Study",
+    "category": "Market Structure & Strategy",
+    "source": "SALP Partner Letter",
+    "source_type": "Hedge Fund Investor Letter Review",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "Why_Wall_Street_Is_Mispricing_Anthropic.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36605333/Why_Wall_Street_Is_Mispricing_Anthropic.mp3",
+    "summary": "Factual breakdown of disclosed annualized revenue growth at Anthropic from early 2025 through October 2026 and forward run-rate assumptions cited in institutional commentary.",
+    "highlights": [
+      "Tracks reported annualized revenue expansion from $1 billion at the start of 2025 to $81 billion by October 2026.",
+      "Outlines the unit-economics math behind projections that combined frontier lab annualized revenue could exceed $1 trillion by year-end 2027.",
+      "Examines the valuation gap between private secondary pricing and public-market proxy multiples."
+    ]
+  },
+  {
+    "id": "ep-12-superintelligence-sp500-concentration",
+    "reference_id": "EA-2026-1220-12",
+    "title": "Index Concentration, Margin Displacement, and S&P 500 Earnings Sensitivity",
+    "category": "Market Structure & Strategy",
+    "source": "SALP Partner Letter",
+    "source_type": "Cross-Asset Strategy Review",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "How_Superintelligence_Destroys_the_S_P_500.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36605335/How_Superintelligence_Destroys_the_S_P_500.mp3",
+    "summary": "Analysis of how rapid frontier AI commercialization affects incumbent S&P 500 sector profit pools, legacy software pricing power, and semiconductor hardware margins.",
+    "highlights": [
+      "Evaluates revenue-cannibalization risks across incumbent enterprise SaaS, consulting, and white-collar service constituents.",
+      "Reviews the letter's stress-test scenarios for custom ASICs versus merchant GPU pricing power as compute scales.",
+      "Identifies structural index concentration vulnerabilities when value accrues to private frontier labs rather than public incumbents."
+    ]
+  },
+  {
+    "id": "ep-13-inside-salp-67-percent-drawdown",
+    "reference_id": "EA-2026-1220-13",
+    "title": "Leverage, Liquidity Risk, and Portfolio Restructuring During SALP's July 2026 Drawdown",
+    "category": "Market Structure & Strategy",
+    "source": "SALP Partner Letter",
+    "source_type": "Fund Risk & Attribution Post-Mortem",
+    "published_date": "2026-12-20",
+    "duration_sec": null,
+    "filename": "Inside_SALP_s_67_Percent_Drawdown.mp3",
+    "audio_url": "https://github.com/user-attachments/files/36605336/Inside_SALP_s_67_Percent_Drawdown.mp3",
+    "summary": "Post-mortem of SALP's 67% peak-to-trough drawdown in July 2026, detailing margin mechanics, block-trade liquidation, and subsequent deleveraging.",
+    "highlights": [
+      "Documents the fund's net performance trajectory from +438.7% in H1 2026 to a -67.0% July drawdown and -65.0% Q3 return.",
+      "Reviews the structural risk-management failures acknowledged in the letter regarding gross leverage and concentrated AI equity exposure.",
+      "Details the post-drawdown elimination of borrowed leverage and short positions in favor of unlevered equities and options."
+    ]
+  }
+  {
     "id": "ep-01-ubs-inflation-rates",
     "reference_id": "EA-2026-1215-01",
     "title": "Disinflation Mechanics and Federal Reserve Rate Path Scenarios",
